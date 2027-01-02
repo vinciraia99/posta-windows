@@ -23,8 +23,11 @@ Personal email on your own server, in a native app for Windows and Linux.
 
 </div>
 
+> [!IMPORTANT]
+> **Development continues at [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows).** I work on Posta there now: new versions, fixes and issues are in that repository. This one stays as it is, at version 1.23.1, and gets no more updates.
+
 > [!NOTE]
-> **Derived from [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows)**, by [andrea1999-wq](https://github.com/andrea1999-wq), and rewritten from scratch. It is maintained separately and not endorsed by the original author. The two can be installed side by side.
+> **Derived from [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows)**, by [andrea1999-wq](https://github.com/andrea1999-wq), and rewritten from scratch. This version is not endorsed by the original author. The two can be installed side by side.
 
 ## Install
 
@@ -110,8 +113,11 @@ cargo build --release
 
 Email personale sul tuo server, in un'app nativa per Windows e Linux.
 
+> [!IMPORTANT]
+> **Lo sviluppo continua su [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows).** Ora lavoro a Posta lì: versioni nuove, correzioni e segnalazioni stanno in quella repo. Questa resta com'è, alla versione 1.23.1, e non riceve più aggiornamenti.
+
 > [!NOTE]
-> **Derivata da [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows)**, di [andrea1999-wq](https://github.com/andrea1999-wq), e riscritta da zero. È mantenuta a parte, senza l'approvazione dell'autore originale. Le due si possono installare insieme.
+> **Derivata da [andrea1999-wq/posta-windows](https://github.com/andrea1999-wq/posta-windows)**, di [andrea1999-wq](https://github.com/andrea1999-wq), e riscritta da zero. Questa versione non è approvata dall'autore originale. Le due si possono installare insieme.
 
 ## Installare
 
